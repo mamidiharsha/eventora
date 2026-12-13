@@ -90,10 +90,6 @@ Latest verified result: **20 tests passed**. The report measured **73.04% statem
 
 ![My bookings with cancellation available](./docs/screenshots/my-bookings.png)
 
-## My AI Usage
 
-I used the AI assistant available through Copilot SDK in VS Code during this implementation. I used it to inspect the existing starter, identify gaps against the assessment, add API regression tests, implement backend and frontend behavior, and run the test suite and production build. I reviewed the changes and test results rather than treating generated code as correct by default.
 
-AI accelerated exploration and made it easier to cover edge cases such as date boundaries, invalid ticket quantities, seat restoration, and ownership checks. It did not replace verification: tests exposed the date-range/zero-price search defect, which was corrected and re-tested. I remain responsible for the architecture, code, and final submission.
 
-The assessment requires original, unedited chat exports in `prompts/`. This environment does not provide a native conversation-export operation, so the exact session export must be saved there from the Copilot product before submission; do not substitute a summary for the original export.
